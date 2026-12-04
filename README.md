@@ -1,10 +1,10 @@
 ## Hello, this's Love98.
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=165 align="center" src="https://github-readme-stats-mu-bice-33.vercel.app/api?username=love98ooo&theme=transparent" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img height="165" align="center" alt="GitHub Stats" src="./profile/stats.svg" />
 </a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=165 align="center" src="https://github-readme-stats-mu-bice-33.vercel.app/api/top-langs/?username=love98ooo&layout=compact&theme=transparent&size_weight=0.3&count_weight=0.7&langs_count=8&hide=html,Vue,Makefile,Dockerfile" />
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <img height="165" align="center" alt="Most Used Languages" src="./profile/top-langs.svg" />
 </a>
 
 ---
